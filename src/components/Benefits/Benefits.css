@@ -1,0 +1,112 @@
+.testimonials {
+  padding: 120px 20px;
+  background: linear-gradient(to bottom, #fffaf0, #ffffff);
+  text-align: center;
+  overflow: hidden;
+}
+
+/* 🔥 TÍTULO PERFECTAMENTE CENTRADO */
+.testimonials h2 {
+  font-size: 36px;
+  margin-bottom: 60px;
+  color: #111;
+
+  width: 100%;
+  text-align: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* contenedor */
+.slider {
+  position: relative;
+  overflow: hidden;
+}
+
+/* ✨ fade lateral */
+.slider::before,
+.slider::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 120px;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.slider::before {
+  left: 0;
+  background: linear-gradient(to right, white, transparent);
+}
+
+.slider::after {
+  right: 0;
+  background: linear-gradient(to left, white, transparent);
+}
+
+/* pista */
+.track {
+  display: flex;
+  gap: 20px;
+  width: max-content;
+  align-items: center;
+}
+
+/* tarjetas base */
+.testimonial-card {
+  min-width: 300px;
+  flex: 0 0 auto;
+
+  background: #FFF0F5;
+  padding: 25px;
+  border-radius: 16px;
+
+  opacity: 0.6;
+  transform: scale(0.9);
+  transition: all 0.4s ease;
+}
+
+/* ✨ tarjeta central destacada */
+.testimonial-card.center {
+  opacity: 1;
+  transform: scale(1.08);
+  background: #ffffff;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+/* hover */
+.testimonial-card:hover {
+  transform: scale(1.12) translateY(-5px);
+}
+
+/* estrellas */
+.stars {
+  color: #e2c15c;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+/* texto */
+.testimonial-card p {
+  font-size: 15px;
+  color: #333;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+/* nombre */
+.testimonial-card span {
+  font-weight: bold;
+  font-size: 14px;
+  color: #000;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  .testimonial-card {
+    min-width: 250px;
+  }
+}

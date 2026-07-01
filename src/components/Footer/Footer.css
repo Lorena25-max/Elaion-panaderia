@@ -1,0 +1,108 @@
+.footer {
+  background: #FFF0F5;
+  backdrop-filter: blur(10px);
+  color: black;
+  padding: 90px 20px 30px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ✨ línea dorada superior */
+.footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, #e2c15c, transparent);
+}
+
+/* contenedor */
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 50px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* 🌿 marca */
+.footer-brand h3 {
+  font-size: 26px;
+  margin-bottom: 12px;
+  letter-spacing: 1px;
+}
+
+.footer-brand p {
+  font-size: 16px;
+  color: black;
+  line-height: 1.7;
+  max-width: 280px;
+}
+
+/* 🔗 links */
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.footer-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0%;
+  height: 2px;
+  background: #e2c15c;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #e2c15c;
+}
+
+.footer-links a:hover::after {
+  width: 100%;
+}
+
+/* 📞 contacto */
+.footer-contact p {
+  font-size: 16px;
+  color: black;
+  margin-bottom: 10px;
+}
+
+/* ✨ separador */
+.footer-bottom {
+  margin-top: 60px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  text-align: center;
+}
+
+.footer-bottom p {
+  font-size: 13px;
+  color: black;
+}
+
+/* 🌟 efecto glow sutil */
+.footer::after {
+  content: "";
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(226,193,92,0.08), transparent 70%);
+  bottom: -100px;
+  right: -100px;
+}

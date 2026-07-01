@@ -1,0 +1,91 @@
+.benefits {
+  padding: 120px 20px;
+  background: linear-gradient(to bottom, #fffaf0, #ffffff);
+  text-align: center;
+}
+
+/* título */
+.benefits h2 {
+  font-size: 36px;
+  margin-bottom: 30px;
+  color: #111;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* grid */
+.benefits-container {
+  max-width: 1100px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.verse {
+  max-width: 600px;
+  margin: 5px auto 60px;
+  font-size: 15px;
+  color: #666;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+.verse span {
+  display: block;
+  margin-top: 2px;
+  font-weight: bold;
+  color: #e2c15c;
+}
+
+/* tarjetas */
+.benefit-card {
+  background: linear-gradient(145deg, #fffaf0, #fff5e6);
+  padding: 35px 25px;
+  border-radius: 20px;
+
+  transition: all 0.4s ease;
+
+  border: 1px solid rgba(226, 193, 92, 0.3);
+}
+
+/* hover elegante */
+.benefit-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 20px 60px rgba(226, 193, 92, 0.25);
+}
+
+/* icono */
+.icon {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+/* título card */
+.benefit-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+/* texto */
+.benefit-card p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* responsive */
+@media (max-width: 900px) {
+  .benefits-container {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .benefits-container {
+    grid-template-columns: 1fr;
+  }
+}
